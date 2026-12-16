@@ -1,5 +1,15 @@
-Senior Software Engineer with 30+ years of experience in Python, Django, and C++, building real-time, protocol-driven, and full-stack web applications.
+## Hi, I'm Monty Hardy
 
-Most of my professional and product code is in private repositories. My current public product is LegacyWise (legacywise.org), a full-stack Django application for Trust, Will, and Power of Attorney documents, with document generation, payments, scheduling, two-factor authentication, and audit logging.
+Senior Software Engineer with 30+ years of experience, including 15+ in Python and 10 in Django. I build real-time, protocol-driven and full-stack web applications.
 
-Code samples or a walkthrough of relevant private work can be discussed during the interview process, subject to confidentiality restrictions.
+**Languages:** Python, C/C++, C#, SQL\
+**Web and APIs:** Django, Flask, RESTful APIs\
+**Databases and tools:** MySQL, SQL Server, Docker, Kubernetes
+
+### Featured project: [LegacyWise](https://www.legacywise.org)
+
+A full-stack Django application for wills, trusts and powers of attorney, with document generation, payments, scheduling, two-factor authentication and audit logging.
+
+Most of my work is in private repositories.
+
+[LinkedIn](https://www.linkedin.com/in/monty-hardy-316ba0b0)
